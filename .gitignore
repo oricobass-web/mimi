@@ -1,0 +1,14 @@
+work/
+models/
+.venv/
+__pycache__/
+*.pyc
+# 実データの録音・動画は入れない
+*.mp4
+*.mp3
+*.wav
+*.m4a
+*.mov
+*.mkv
+# fixtures の作り物の音だけは例外（自分で合成したもの）
+!fixtures/**/*.wav
